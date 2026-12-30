@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ferdinand Porsche Automotive &amp; Body Shop | Taller mecánico en Morelia</title>
+  <meta name="description" content="Taller mecánico en Morelia con más de 25 años de experiencia. Mecánica general, hojalatería y pintura, diagnóstico por computadora, híbridos y eléctricos. Agenda o cotiza por WhatsApp.">
+  <meta property="og:title" content="Ferdinand Porsche Automotive &amp; Body Shop">
+  <meta property="og:description" content="Taller mecánico en Morelia. Agenda tu cita o cotiza por WhatsApp.">
+  <meta property="og:type" content="website">
+  <!-- <meta property="og:image" content="img/compartir.jpg"> (imagen de 1200x630 para cuando compartan el enlace) -->
+  <meta name="theme-color" content="#D71920">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ===== BARRA SUPERIOR (estado abierto/cerrado) ===== -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <span class="status" id="status">
+        <span class="status__dot" aria-hidden="true"></span>
+        <strong class="status__title">Horario</strong>
+        <span class="status__text"></span>
+      </span>
+      <span>Av. Morelos Sur 1650, Félix Ireta · <a href="tel:4433148099">443 314 8099</a></span>
+    </div>
+  </div>
+
+  <!-- ===== ENCABEZADO ===== -->
+  <header class="site-header">
+    <div class="container header__inner">
+      <a href="#inicio" class="brand">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#D71920" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 8h3V6h4v2h3l2 3h2v5h-2l-2 2H9l-2-2H5v-3H3v-3h2v-2z"/></svg>
+        <span class="brand__text">
+          <span class="brand__name">FERDINAND PORSCHE</span>
+          <span class="brand__sub">AUTOMOTIVE &amp; BODY SHOP</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#como">¿Cómo funciona?</a>
+        <a href="#resenas">Reseñas</a>
+        <a href="#preguntas">Preguntas</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a class="btn btn--red ease press" href="#cita">Agendar cita</a>
+    </div>
+    <div class="progress" aria-hidden="true"></div>
+  </header>
+
+  <main>
+
+    <!-- ===== PORTADA / CARRUSEL ===== -->
+    <section id="inicio" class="hero" aria-label="Promociones" aria-roledescription="carrusel">
+      <!-- Para poner la foto: cambia este div por <img class="hero__bg" src="img/portada.jpg" alt=""> -->
+      <div class="hero__bg placeholder placeholder--dark">Foto principal del taller</div>
+      <div class="hero__overlay"></div>
+      <div class="container hero__inner">
+        <div class="hero__slides">
+          <article class="slide is-active" data-slide="0">
+            <span class="chip">MÁS DE 25 AÑOS</span>
+            <h1 class="hero__title">Tu auto, en las mejores manos</h1>
+            <p class="hero__text">Mecánica general, hojalatería y pintura con garantía en cada reparación.</p>
+            <div class="hero__ctas">
+              <a class="btn btn--red btn--lg ease press" href="#cita">Agendar cita <span class="arr ease" aria-hidden="true">→</span></a>
+              <a class="btn btn--white btn--lg ease press js-wa" href="#">Cotizar por WhatsApp</a>
+            </div>
+          </article>
+          <article class="slide" data-slide="1" hidden>
+            <span class="chip">DIAGNÓSTICO POR COMPUTADORA</span>
+            <h2 class="hero__title">Encontramos la falla real</h2>
+            <p class="hero__text">Revisamos tu auto a fondo y te explicamos qué tiene antes de reparar. Sin sorpresas.</p>
+            <div class="hero__ctas">
+              <a class="btn btn--red btn--lg ease press" href="#cita">Pedir diagnóstico <span class="arr ease" aria-hidden="true">→</span></a>
+              <a class="btn btn--white btn--lg ease press js-wa" href="#">Cotizar por WhatsApp</a>
+            </div>
+          </article>
+          <article class="slide" data-slide="2" hidden>
+            <span class="chip">SERVICIO A DOMICILIO</span>
+            <h2 class="hero__title">¿Te quedaste tirado? Vamos por ti</h2>
+            <p class="hero__text">Atendemos emergencias a domicilio en Morelia. Llámanos y te ayudamos.</p>
+            <div class="hero__ctas">
+              <a class="btn btn--red btn--lg ease press" href="tel:4433148099">Llamar ahora <span class="arr ease" aria-hidden="true">→</span></a>
+              <a class="btn btn--white btn--lg ease press js-wa" href="#">Cotizar por WhatsApp</a>
+            </div>
+          </article>
+        </div>
+        <div class="hero__controls">
+          <button class="round-btn ease press" type="button" data-prev aria-label="Anterior">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+          </button>
+          <button class="dot is-active" type="button" data-go="0" aria-label="Ver mensaje 1"><span class="dot__fill"></span></button>
+          <button class="dot" type="button" data-go="1" aria-label="Ver mensaje 2"><span class="dot__fill"></span></button>
+          <button class="dot" type="button" data-go="2" aria-label="Ver mensaje 3"><span class="dot__fill"></span></button>
+          <button class="round-btn ease press" type="button" data-next aria-label="Siguiente">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ACCESOS RÁPIDOS ===== -->
+    <section class="container quick" aria-label="Accesos rápidos">
+      <a class="quick__card card lift ease press" href="#cita" data-tipo="cita">
+        <span class="ico ease"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D71920" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v15H4zM4 10h16M8 3v4M16 3v4"/></svg></span>
+        <span class="quick__text"><strong>Agenda tu cita</strong><span>Elige día y servicio en un minuto</span></span>
+        <span class="arr ease" aria-hidden="true">→</span>
+      </a>
+      <a class="quick__card card lift ease press js-wa" href="#">
+        <span class="ico ease"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D71920" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.6-4.8A8.5 8.5 0 1 1 8 19.6z"/></svg></span>
+        <span class="quick__text"><strong>Cotiza por WhatsApp</strong><span>Respuesta rápida y sin compromiso</span></span>
+        <span class="arr ease" aria-hidden="true">→</span>
+      </a>
+      <a class="quick__card card lift ease press" href="tel:4433148099">
+        <span class="ico ease"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D71920" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4M12 17h.01M10.3 3.9L2 18a2 2 0 0 0 1.7 3h16.6A2 2 0 0 0 22 18L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg></span>
+        <span class="quick__text"><strong>¿Emergencia?</strong><span>Vamos a domicilio · 443 314 8099</span></span>
+        <span class="arr ease" aria-hidden="true">→</span>
+      </a>
+    </section>
+
+    <!-- ===== SERVICIOS ===== -->
+    <section id="servicios" class="container section">
+      <div class="section__head section__head--split reveal">
+        <div>
+          <span class="eyebrow">NUESTROS SERVICIOS</span>
+          <h2 class="h2">Todo para tu auto, en un solo lugar</h2>
+        </div>
+        <p class="muted">Atendemos todas las marcas: gasolina, diésel, híbridos y eléctricos. Toca un servicio para cotizarlo.</p>
+      </div>
+      <div class="grid-cards">
+        <a class="service card lift ease press reveal" href="#cita" data-service="Afinación">
+          <span class="ico ico--lg ease"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#D71920" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></span>
+          <strong>Afinación</strong><span class="muted">Menor y mayor, aceite, bujías y filtros.</span>
+          <span class="service__cta">Cotizar <span class="arr ease" aria-hidden="true">→</span></span>
+        </a>
+        <a class="service card lift ease press reveal" href="#cita" data-service="Frenos">
+          <span class="ico ico--lg ease"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#D71920" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0M9 12a3 3 0 1 0 6 0a3 3 0 1 0-6 0"/></svg></span>
+          <strong>Frenos</strong><span class="muted">Balatas, discos, tambores y ABS.</span>
+          <span class="service__cta">Cotizar <span class="arr ease" aria-hidden="true">→</span></span>
+        </a>
+        <a class="service card lift ease press reveal" href="#cita" data-service="Suspensión">
+          <span class="ico ico--lg ease"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#D71920" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h10M7 21h10M8 6l8 2-8 2 8 2-8 2 8 2-8 2"/></svg></span>
+          <strong>Suspensión</strong><span class="muted">Amortiguadores, rótulas, alineación y balanceo.</span>
+          <span class="service__cta">Cotizar <span class="arr ease" aria-hidden="true">→</span></span>
+        </a>
+        <a class="service card lift ease press reveal" href="#cita" data-service="Transmisión">
+          <span class="ico ico--lg ease"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#D71920" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9L7 7M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg></span>
+          <strong>Transmisión</strong><span class="muted">Manual y automática, clutch y fugas.</span>
+          <span class="service__cta">Cotizar <span class="arr ease" aria-hidden="true">→</span></span>
+        </a>
+        <a class="service card lift ease press reveal" href="#cita" data-service="Sistema eléctrico">
+          <span class="ico ico--lg ease"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#D71920" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></span>
+          <strong>Sistema eléctrico</strong><span class="muted">Batería, alternador, marcha y luces.</span>
+          <span class="service__cta">Cotizar <span class="arr ease" aria-hidden="true">→</span></span>
+        </a>
+        <a class="service card lift ease press reveal" href="#cita" data-service="Diagnóstico por computadora">
+          <span class="ico ico--lg ease"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#D71920" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18v11H3zM8 20h8M7 11h3l2-3 2 5 1-2h2"/></svg></span>
+          <strong>Diagnóstico por computadora</strong><span class="muted">Escáner y lectura de códigos de falla.</span>
+          <span class="service__cta">Cotizar <span class="arr ease" aria-hidden="true">→</span></span>
+        </a>
+        <a class="service card lift ease press reveal" href="#cita" data-service="Híbridos y eléctricos">
+          <span class="ico ico--lg ease"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#D71920" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 2v5M15 2v5M6 7h12v4a6 6 0 0 1-12 0zM12 17v5"/></svg></span>
+          <strong>Híbridos y eléctricos</strong><span class="muted">Revisión y mantenimiento especializado.</span>
+          <span class="service__cta">Cotizar <span class="arr ease" aria-hidden="true">→</span></span>
+        </a>
+        <a class="service card lift ease press reveal" href="#cita" data-service="Hojalatería y pintura">
+          <span class="ico ico--lg ease"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#D71920" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13l2-5h14l2 5v5h-3v-2H6v2H3zM7 13h.01M17 13h.01"/></svg></span>
+          <strong>Hojalatería y pintura</strong><span class="muted">Golpes, carrocería y pintura.</span>
+          <span class="service__cta">Cotizar <span class="arr ease" aria-hidden="true">→</span></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===== POR QUÉ ELEGIRNOS ===== -->
+    <section class="band band--gray" aria-label="Por qué elegirnos">
+      <div class="container section why">
+        <!-- Para poner la foto: cambia este div por <img class="why__img" src="img/instalaciones.jpg" alt="Instalaciones del taller"> -->
+        <div class="why__img placeholder reveal">Foto de las instalaciones</div>
+        <div class="why__content">
+          <span class="eyebrow">¿POR QUÉ ELEGIRNOS?</span>
+          <h2 class="h2 reveal">Más de 25 años cuidando los autos de Morelia</h2>
+          <div class="grid-reasons">
+            <div class="reason card lift ease reveal"><span class="reason__n">01</span><strong>Más de 25 años</strong><span class="muted">Trabajamos todas las marcas y tipos de motor.</span></div>
+            <div class="reason card lift ease reveal"><span class="reason__n">02</span><strong>Garantía</strong><span class="muted">Respaldamos cada trabajo que hacemos.</span></div>
+            <div class="reason card lift ease reveal"><span class="reason__n">03</span><strong>Calidad</strong><span class="muted">Diagnóstico preciso, sin cambiar piezas a ciegas.</span></div>
+            <div class="reason card lift ease reveal"><span class="reason__n">04</span><strong>Atención al cliente</strong><span class="muted">Te mantenemos informado en cada paso.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CÓMO FUNCIONA ===== -->
+    <section id="como" class="container section section--center">
+      <div class="section__head reveal">
+        <span class="eyebrow">¿CÓMO FUNCIONA?</span>
+        <h2 class="h2">Tu auto listo en 3 pasos</h2>
+      </div>
+      <div class="steps">
+        <div class="steps__line" aria-hidden="true"><div class="steps__fill"></div></div>
+        <div class="step reveal"><span class="step__n">1</span><strong>Agenda o cotiza</strong><span class="muted">Por la web o por WhatsApp, en menos de un minuto.</span></div>
+        <div class="step reveal"><span class="step__n">2</span><strong>Diagnóstico</strong><span class="muted">Revisamos tu auto y te damos un presupuesto claro antes de reparar.</span></div>
+        <div class="step reveal"><span class="step__n">3</span><strong>Reparación con garantía</strong><span class="muted">Te entregamos tu auto listo y con garantía por escrito.</span></div>
+      </div>
+    </section>
+
+    <!-- ===== RESEÑAS ===== -->
+    <section id="resenas" class="band band--dark">
+      <div class="container section section--center">
+        <div class="section__head reveal">
+          <span class="eyebrow eyebrow--light">RESEÑAS</span>
+          <h2 class="h2">Lo que dicen nuestros clientes</h2>
+        </div>
+        <div class="grid-reviews">
+          <!-- Reemplaza los textos entre corchetes con reseñas reales -->
+          <div class="review reveal"><span class="stars" aria-label="5 estrellas">★★★★★</span><p>[Reseña del cliente]</p><strong>[Nombre del cliente]</strong></div>
+          <div class="review reveal"><span class="stars" aria-label="5 estrellas">★★★★★</span><p>[Reseña del cliente]</p><strong>[Nombre del cliente]</strong></div>
+          <div class="review reveal"><span class="stars" aria-label="5 estrellas">★★★★★</span><p>[Reseña del cliente]</p><strong>[Nombre del cliente]</strong></div>
+        </div>
+        <a class="btn btn--white ease press" id="review-link" href="#">Dejar mi reseña en Google</a>
+      </div>
+    </section>
+
+    <!-- ===== CITAS Y COTIZACIONES ===== -->
+    <section id="cita" class="container section booking">
+      <div class="booking__intro reveal">
+        <span class="eyebrow">CITAS Y COTIZACIONES</span>
+        <h2 class="h2">Agenda o cotiza en línea</h2>
+        <p class="muted lead">Llena tus datos y te enviamos a WhatsApp con tu solicitud lista. Te confirmamos lo antes posible.</p>
+        <div class="alert">
+          <strong>¿Emergencia en el camino?</strong>
+          <span>Vamos a domicilio. Llama al <a href="tel:4433148099">443 314 8099</a>.</span>
+        </div>
+      </div>
+
+      <form class="form card" id="booking-form" novalidate>
+        <div class="tabs" role="group" aria-label="Tipo de solicitud">
+          <span class="tabs__pill ease" aria-hidden="true"></span>
+          <button type="button" class="tabs__btn" data-tipo="cita" aria-pressed="true">Agendar cita</button>
+          <button type="button" class="tabs__btn" data-tipo="cotizacion" aria-pressed="false">Pedir cotización</button>
+        </div>
+
+        <label class="field">Nombre *
+          <span class="field__wrap">
+            <input type="text" name="nombre" placeholder="Tu nombre" autocomplete="name" required>
+            <svg class="field__ok" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#178C46" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+          </span>
+        </label>
+        <label class="field">Teléfono / WhatsApp *
+          <span class="field__wrap">
+            <input type="tel" name="telefono" inputmode="numeric" placeholder="443 000 0000" autocomplete="tel" required>
+            <svg class="field__ok" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#178C46" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+          </span>
+        </label>
+        <label class="field">Vehículo
+          <input type="text" name="vehiculo" placeholder="Marca, modelo y año">
+        </label>
+        <label class="field">Servicio
+          <select name="servicio">
+            <option>Diagnóstico / no sé qué tiene</option>
+            <option>Afinación</option>
+            <option>Frenos</option>
+            <option>Suspensión</option>
+            <option>Transmisión</option>
+            <option>Sistema eléctrico</option>
+            <option>Diagnóstico por computadora</option>
+            <option>Híbridos y eléctricos</option>
+            <option>Hojalatería y pintura</option>
+          </select>
+        </label>
+
+        <div class="field field--full" id="days-field">
+          <span>¿Qué día te queda mejor?</span>
+          <div class="days" id="days" role="group" aria-label="Día preferido"></div>
+        </div>
+
+        <label class="field field--full">¿Qué le pasa a tu auto?
+          <textarea name="detalles" rows="3" placeholder="Ruidos, fallas o el servicio que necesitas"></textarea>
+        </label>
+
+        <p class="form__error" id="form-error" role="alert" hidden>Escribe tu nombre y un teléfono de 10 dígitos para continuar.</p>
+
+        <button class="btn btn--red btn--block ease press" type="submit" id="submit-btn">
+          <svg class="submit__check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+          <span class="submit__label">Agendar por WhatsApp</span>
+        </button>
+        <p class="form__ok" id="form-ok" role="status" hidden>Tu solicitud está lista. <a id="wa-open" href="#" target="_blank" rel="noopener">Abrir WhatsApp y enviar →</a></p>
+        <p class="form__legal">Al enviar aceptas nuestro <a href="#">aviso de privacidad</a>.</p>
+      </form>
+    </section>
+
+    <!-- ===== PREGUNTAS FRECUENTES ===== -->
+    <section id="preguntas" class="band band--gray">
+      <div class="container container--narrow section">
+        <div class="section__head section--center reveal">
+          <span class="eyebrow">PREGUNTAS FRECUENTES</span>
+          <h2 class="h2">Resolvemos tus dudas</h2>
+        </div>
+        <div class="faq" id="faq">
+          <div class="faq__item reveal">
+            <button type="button" class="faq__q" aria-expanded="false">¿Necesito cita para llevar mi auto?<span class="faq__icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+            <div class="faq__a"><div><p>Te recomendamos agendar para atenderte más rápido, pero también recibimos autos sin cita según disponibilidad.</p></div></div>
+          </div>
+          <div class="faq__item reveal">
+            <button type="button" class="faq__q" aria-expanded="false">¿Sus reparaciones tienen garantía?<span class="faq__icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+            <div class="faq__a"><div><p>Sí, todos nuestros trabajos cuentan con garantía. Te explicamos sus condiciones al entregarte tu auto. [CONFIRMAR CONDICIONES]</p></div></div>
+          </div>
+          <div class="faq__item reveal">
+            <button type="button" class="faq__q" aria-expanded="false">¿Atienden autos híbridos y eléctricos?<span class="faq__icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+            <div class="faq__a"><div><p>Sí. Además de autos a gasolina y diésel, damos servicio a vehículos híbridos y eléctricos.</p></div></div>
+          </div>
+          <div class="faq__item reveal">
+            <button type="button" class="faq__q" aria-expanded="false">¿Cómo funciona el servicio a domicilio?<span class="faq__icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+            <div class="faq__a"><div><p>Si tu auto se descompone en el camino, llámanos al 443 314 8099 y vamos a apoyarte en Morelia.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACTO ===== -->
+    <section id="contacto" class="container section contact">
+      <div class="contact__info reveal">
+        <span class="eyebrow">CONTACTO</span>
+        <h2 class="h2">Visítanos</h2>
+        <div class="info"><span class="info__label">Dirección</span><span>Av. Morelos Sur 1650, Col. Félix Ireta<br>C.P. 58070, Morelia, Michoacán</span></div>
+        <div class="info"><span class="info__label">Teléfonos</span><a href="tel:4433148099">443 314 8099</a><a href="tel:4433153504">443 315 3504</a></div>
+        <div class="info"><span class="info__label">Horario</span><span>Lunes a viernes: [HORARIO]<br>Sábado: [HORARIO]</span></div>
+        <a class="btn btn--dark ease press" id="directions-link" href="#" target="_blank" rel="noopener">Cómo llegar →</a>
+      </div>
+      <div class="map reveal">
+        <iframe
+          title="Ubicación del taller en Google Maps"
+          src="https://www.google.com/maps?q=19.6873183,-101.1921079&z=17&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen></iframe>
+        <a class="map__card ease" id="maps-link" href="#" target="_blank" rel="noopener">
+          <span><strong>Ferdinand Porsche Automotive &amp; Body Shop</strong><span class="muted">Av. Morelos Sur, Félix Ireta · Morelia</span></span>
+          <span class="map__cta">Ver en Google Maps <span class="arr ease" aria-hidden="true">→</span></span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== PIE DE PÁGINA ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="footer__brand"><strong>FERDINAND PORSCHE</strong><span>Automotive &amp; Body Shop · Morelia, Michoacán</span></span>
+      <nav class="nav nav--footer" aria-label="Pie de página">
+        <a href="#servicios">Servicios</a>
+        <a href="#cita">Agendar cita</a>
+        <a href="#preguntas">Preguntas</a>
+        <a href="#contacto">Contacto</a>
+        <a href="#">Aviso de privacidad</a>
+      </nav>
+      <span>© <span id="year">2026</span> · Taller independiente</span>
+    </div>
+  </footer>
+
+  <!-- ===== BOTÓN FLOTANTE DE WHATSAPP ===== -->
+  <a class="wa-float ease press js-wa" href="#" aria-label="Escríbenos por WhatsApp">
+    <span class="wa-float__tip">¿Dudas? Escríbenos</span>
+    <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.6-4.8A8.5 8.5 0 1 1 8 19.6z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8a4 4 0 0 1-1.8-1.8l.8-1-1-2z"/></svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
